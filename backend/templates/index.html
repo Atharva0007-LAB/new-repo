@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Requirement Translator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Requirement Translator</h1>
+        <textarea id="inputText" placeholder="Enter business requirement..."></textarea>
+        <button id="translateBtn">Translate</button>
+        <h2>Developer-Friendly Tasks:</h2>
+        <ul id="taskList"></ul>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
